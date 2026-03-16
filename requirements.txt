@@ -1,0 +1,5 @@
+# Software Leftover Cleaner — Python dependencies
+#
+# colorama is optional but strongly recommended for coloured CLI output.
+# Install with:  pip install -r requirements.txt
+colorama>=0.4.6
